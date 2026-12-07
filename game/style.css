@@ -1,0 +1,38 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #14101c;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  background: #241a2e;
+  border: 3px solid #6b4f2a;
+  border-radius: 6px;
+  cursor: default;
+}
+
+#hint {
+  margin: 0;
+  color: #bfae8e;
+  font-size: 14px;
+  font-style: italic;
+  text-align: center;
+}
